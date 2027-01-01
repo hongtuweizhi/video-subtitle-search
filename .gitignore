@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 本地数据缓存（字幕正文、台账、模式文件，绝不入库）
+.video-subs/
+*.log
+*.bak
+
+# 编辑器/系统
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

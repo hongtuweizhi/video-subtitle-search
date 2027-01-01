@@ -1,0 +1,5 @@
+interface:
+  display_name: "Video Subtitle Search"
+  short_description: "搜视频+全网文字，抓 AI 字幕，按时间戳引用并自动总结"
+policy:
+  allow_implicit_invocation: true
