@@ -3,7 +3,7 @@
 // @namespace    vsearch-bridge
 // @version      0.2.0
 // @description  在B站视频页抓取 AI字幕/CC字幕，回传本地接收器(127.0.0.1:17325)。右下角有 开/关 按钮；带 vs_auto=1 打开的页面抓完自动关闭标签。
-// @author       77061
+// @author       hongtuweizhi
 // @match        https://www.bilibili.com/video/*
 // @match        https://www.bilibili.com/medialist/play/*
 // @run-at       document-idle
